@@ -1,0 +1,4 @@
+make,model,start,end,engine,sku,ah,cca,length,width,height,price_rub
+Demo,City,2015,2019,2.0,SAMPLE-60,60,540,242,175,190,6500
+Demo,City,2017,2020,2.0,SAMPLE-62,62,580,242,175,190,7200
+Demo,City,2017,2020,1.6,SAMPLE-55,55,480,207,175,190,5900
